@@ -1,0 +1,12 @@
+{
+  "installment_piece": {
+    "prefix": "installment_piece",
+    "body": "installment_piece(${1:amount}, ${2:count}, ${3:index})",
+    "description": "Installment Piece \u00b7 Distribute minor units across equal installments, assigning one extra unit to each earliest installment until the remainder is exhausted."
+  },
+  "Import installment_piece": {
+    "prefix": "use_installment_piece",
+    "body": "use vendor::installment_piece::installment_piece;",
+    "description": "Import the installed Installment Piece module"
+  }
+}
