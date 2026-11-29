@@ -6,6 +6,9 @@ Distribute minor units across equal installments, assigning one extra unit to ea
 
 Commerce, allocation and measurement · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-installment-piece](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-installment-piece.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-installment-piece)
+
 ## Function
 
 ```blyx
